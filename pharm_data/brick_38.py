@@ -37,6 +37,7 @@ BRICK = {
         },
         {
             "slug": "vancomycin_adverse_effects",
+            "images": {"Infusion syndrome (red man)": "pic_img/fig-pharm-38-03.jpg"},
             "title": "Vancomycin Adverse Effects",
             "subtitle": "Match each adverse effect to its mechanism or feature, what raises the risk, and its frequency or prevention",
             "categories": ["Mechanism or Feature", "Raises the Risk", "Frequency or Prevention"],
@@ -93,6 +94,7 @@ BRICK = {
         },
         {
             "slug": "clinical_decisions",
+            "images": {"Flushing during a fast vancomycin infusion": "pic_img/fig-pharm-38-03.jpg"},
             "title": "Clinical Decisions",
             "subtitle": "Match each clinical scenario to the best agent or action and the reason for it",
             "categories": ["Best Agent or Action", "Rationale"],

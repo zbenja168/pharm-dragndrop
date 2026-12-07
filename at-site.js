@@ -16,6 +16,11 @@ window.AT_SITE = {
    "label": "Games",
    "url": "https://zbenja168.github.io/pharm-dragndrop/",
    "current": true
+  },
+  {
+   "label": "Brick Buzz",
+   "url": "https://zbenja168.github.io/BuzzCards/?c=pharm",
+   "current": false
   }
  ],
  "home": "pharm_index.html"

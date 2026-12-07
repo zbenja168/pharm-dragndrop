@@ -42,6 +42,7 @@ BRICK = {
         },
         {
             "slug": "alpha1_receptor_sites",
+            "images": {"Prostate and bladder neck": "pic_img/fig-pharm-17-02.jpg"},
             "title": "α1-Receptor Locations & Effects",
             "subtitle": "Match each α1-receptor location to the effect of activation and the result of blockade",
             "categories": ["Effect of α1 Activation", "Result of α1-Blockade"],

@@ -88,6 +88,7 @@ BRICK = {
         },
         {
             "slug": "ccb_adverse_effects",
+            "images": {"Peripheral (pedal) edema": "pic_img/fig-pharm-24-04.jpg"},
             "title": "Adverse Effects and Contraindications",
             "subtitle": "Match each adverse effect to its mechanism and the drug(s) most associated with it",
             "categories": ["Adverse Effect / Issue", "Underlying Mechanism", "Most Associated Drug(s)"],

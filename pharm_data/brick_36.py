@@ -88,6 +88,7 @@ BRICK = {
         },
         {
             "slug": "beta_lactam_reactions",
+            "images": {"Aminopenicillin rash": "pic_img/fig-pharm-36-05.jpg"},
             "title": "β-lactam Reactions",
             "subtitle": "Match each reaction to its mechanism, setting or timing, and manifestations",
             "categories": ["Mechanism", "Setting or Timing", "Manifestations"],
